@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Redline Auto Parts V4
 Run npm install and npm run dev in this folder. Register a new local account first; old demo logins were not stored. Passwords are salted and hashed locally; this is not production authentication. Prices are in src/main.jsx. Manual offers per unit: under 1000 10%, 1000-1999 15%, 2000-2999 20%, 3000+ 25%. Cart changes reset offers. The homepage opens directly without an intro video. Product images are illustrative crops, not verified manufacturer photos. UPI QR does not verify payment.
 
@@ -19,3 +20,6 @@ Copy .env.example to .env and set a private PAYMENT_SETTINGS_KEY. Restart npm ru
 
 ## V11
 Automatic discounts replaced by four single-use-per-local-account coupons: REDLINE100 (100 off 500), WELCOMEBACK150 (150 off 1000), AUTO200 (200 off 2000), DRIVE250 (250 off 3000). Coupons consumed only on completed demo orders. Local customer deletion retains order history and coupon redemption history. Admin inventory uses responsive product cards. Admin earnings and purchase history reflect V11 demo receipts only; previous demo orders are not imported. UPI remains unverified, so no UPI earnings are recorded. No centralized authentication or database is included.
+=======
+# Redline-auto-parts
+>>>>>>> a655b9aa52cce56ad5f87155663aeaa91e5e5652
